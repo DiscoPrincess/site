@@ -2647,237 +2647,6 @@
         "url": "https://treblo.com/song/a6767a8e-213f-407c-95f0-dde8709ae346"
       },
       {
-        "id": "2425cecf-babd-4e94-b3ef-eba6eddeae19",
-        "title": "Child in the Dark",
-        "artist": "scattie",
-        "audio": "https://cdn.treblo.com/generations3/audio_8e74af40-a573-40a7-8b68-7faff75c3195_1.ogg",
-        "artwork": "https://scdn.treblo.com/images/uploadart-e01a37dc-c570-43d1-8d47-aff37b6ba9db.webp",
-        "duration": 168,
-        "tags": [
-          "ominous",
-          "industrial",
-          "aggressive",
-          "alternative pop",
-          "hardcore",
-          "industrial techno",
-          "2020s",
-          "electro-industrial",
-          "dark pop"
-        ],
-        "alignedLyrics": [
-          {
-            "end": 0.975,
-            "text": "[Intro]",
-            "start": 0
-          },
-          {
-            "end": 3.111,
-            "text": "Tick tock tick tock",
-            "start": 0.975
-          },
-          {
-            "end": 6.92,
-            "text": "Don't hold your breath",
-            "start": 4.226
-          },
-          {
-            "end": 7.57,
-            "text": "[Verse 1]",
-            "start": 6.92
-          },
-          {
-            "end": 14.861,
-            "text": "I wear my heart like glitter on a black dress",
-            "start": 7.57
-          },
-          {
-            "end": 22.245,
-            "text": "Don't hold your breath don't waste your time",
-            "start": 15.186
-          },
-          {
-            "end": 29.907,
-            "text": "You can't touch me for I am the child in the dark",
-            "start": 22.895
-          },
-          {
-            "end": 38.592,
-            "text": "You love the crash not the prayer at all",
-            "start": 30.465
-          },
-          {
-            "end": 39.66,
-            "text": "[Pre-Chorus]",
-            "start": 38.592
-          },
-          {
-            "end": 44.118,
-            "text": "Be careless and I will haunt you in the dark",
-            "start": 39.66
-          },
-          {
-            "end": 50.109,
-            "text": "Be careless I will haunt you",
-            "start": 47.276
-          },
-          {
-            "end": 53.034,
-            "text": "[Chorus]",
-            "start": 50.109
-          },
-          {
-            "end": 57.26,
-            "text": "Amazing is the red light thunder of Code Crimson",
-            "start": 53.034
-          },
-          {
-            "end": 59.768,
-            "text": "Amazing is the red light",
-            "start": 57.771
-          },
-          {
-            "end": 63.808,
-            "text": "This is my neon blood thunder of Code Crimson",
-            "start": 60.325
-          },
-          {
-            "end": 65.898,
-            "text": "You can't touch me in the dark",
-            "start": 64.273
-          },
-          {
-            "end": 68.685,
-            "text": "[Drop]",
-            "start": 65.898
-          },
-          {
-            "end": 70.496,
-            "text": "Neon blood neon blood",
-            "start": 68.685
-          },
-          {
-            "end": 74.257,
-            "text": "Runnin' red through the dark",
-            "start": 70.496
-          },
-          {
-            "end": 75.511,
-            "text": "[Verse 2]",
-            "start": 74.257
-          },
-          {
-            "end": 78.576,
-            "text": "I keep your secrets in locks and keys",
-            "start": 75.511
-          },
-          {
-            "end": 80.434,
-            "text": "All in your dreams",
-            "start": 79.18
-          },
-          {
-            "end": 84.149,
-            "text": "Ein Herz ein Schlag all in your dreams",
-            "start": 81.177
-          },
-          {
-            "end": 88.004,
-            "text": "All in your dreams",
-            "start": 86.657
-          },
-          {
-            "end": 93.019,
-            "text": "[Bridge]",
-            "start": 88.004
-          },
-          {
-            "end": 95.248,
-            "text": "Don't hold your breath don't waste your time",
-            "start": 93.019
-          },
-          {
-            "end": 97.895,
-            "text": "You can't touch me",
-            "start": 96.223
-          },
-          {
-            "end": 102.632,
-            "text": "Child in the dark child in the dark",
-            "start": 99.846
-          },
-          {
-            "end": 111.549,
-            "text": "Be careless and I will haunt you in the dark",
-            "start": 107.462
-          },
-          {
-            "end": 115.31,
-            "text": "I keep your secrets in locks and keys",
-            "start": 112.617
-          },
-          {
-            "end": 122.834,
-            "text": "[Breakdown]",
-            "start": 115.31
-          },
-          {
-            "end": 125.063,
-            "text": "Shhh all in your dreams",
-            "start": 122.834
-          },
-          {
-            "end": 129.289,
-            "text": "Amazing is the red light",
-            "start": 127.338
-          },
-          {
-            "end": 129.382,
-            "text": "[Final Chorus]",
-            "start": 129.289
-          },
-          {
-            "end": 133.515,
-            "text": "Amazing is the red light thunder of Code Crimson",
-            "start": 129.382
-          },
-          {
-            "end": 137.137,
-            "text": "Don't hold your breath don't waste your time",
-            "start": 134.49
-          },
-          {
-            "end": 142.571,
-            "text": "You can't touch me for I am the child in the dark",
-            "start": 138.112
-          },
-          {
-            "end": 148.979,
-            "text": "Be careless and I will haunt you in the dark",
-            "start": 144.475
-          },
-          {
-            "end": 156.781,
-            "text": "I keep your secrets in locks and keys",
-            "start": 153.53
-          },
-          {
-            "end": 158.592,
-            "text": "All in your dreams",
-            "start": 157.106
-          },
-          {
-            "end": 162.029,
-            "text": "Thunder of Code Crimson",
-            "start": 160.078
-          }
-        ],
-        "lyrics": "$23",
-        "likes": 4,
-        "plays": 37,
-        "comments": 0,
-        "url": "https://treblo.com/song/2425cecf-babd-4e94-b3ef-eba6eddeae19"
-      },
-      {
         "id": "a203b02d-d32a-46ab-8fc7-6e96e47aab14",
         "title": "Subsonic Collapse #BASSBATTLE",
         "artist": "jintymculloch",
@@ -3156,7 +2925,7 @@
             "start": 170.017
           }
         ],
-        "lyrics": "$24",
+        "lyrics": "$23",
         "likes": 11,
         "plays": 69,
         "comments": 0,
@@ -3457,7 +3226,7 @@
             "start": 175.125
           }
         ],
-        "lyrics": "$25",
+        "lyrics": "$24",
         "likes": 17,
         "plays": 220,
         "comments": 4,
@@ -3740,7 +3509,7 @@
             "start": 251.379
           }
         ],
-        "lyrics": "$26",
+        "lyrics": "$25",
         "likes": 4,
         "plays": 37,
         "comments": 1,
@@ -4316,7 +4085,7 @@
             "start": 167.88
           }
         ],
-        "lyrics": "$27",
+        "lyrics": "$26",
         "likes": 11,
         "plays": 34,
         "comments": 3,
@@ -4655,17 +4424,17 @@
             "start": 217.525
           }
         ],
-        "lyrics": "$28",
+        "lyrics": "$27",
         "likes": 25,
         "plays": 260,
         "comments": 3,
         "url": "https://treblo.com/song/b46879dc-cf28-45ec-b156-604cdcab0ebc"
       }
     ],
-    "trackCount": 17,
-    "duration": 3567,
-    "trackLikes": 190,
-    "plays": 1657,
-    "artists": 12
+    "trackCount": 16,
+    "duration": 3399,
+    "trackLikes": 186,
+    "plays": 1620,
+    "artists": 11
   }
 ]

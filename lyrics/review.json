@@ -772,7 +772,7 @@
     "suggestions": [
       {
         "original": "◦ 🐙 ○ · ◦ ◦ ○ ◦ ◦ · 🐟 ◦ · ◦ ◯ ○ ○ ◦ · · · · ◦\n· 🪼 🐟 ◯ ◯ ◯ · ◦ ◯ · ◯ · · 🪼 ◦ ◦ · · · · 🐟 · · ◦ · ◦\n· ◦ · ◦ · · · · ◦ · · · 🐙 🫧 ◦ ◦ ◦ 🐟 ◦ · · ◦ ◯ ·\n· ◯ · ○ 🐋 ◯ ◦ ○ ○ ○ · ◦ · ○ · ◯ ○ · ◦ · ◦ · ○ · ◦\n· ◦ ○ · 🐟 ◦ ◯ 🐠 ○ ◦ ◦ · · · ◯ 🪼 ○ ◦ · · ○ · ◦ · · ○\n. ∴ ⁘ . 🫧 · · ◦ ∴ . ◦ 🐙 · . . · . . . · . · · ·\n. . 🦀 . ◦ · ◦ 🫧 🐚 · . · . . ∴ . ⁘ · · ◦ . . ∴ .\n∴ . . ◦ ⁘ ⁘ ∴ 🐙 ∴ · 🫧 . . 🦀 · · ◦ . ◦ 🦀 · ⭐ . · ·\n◦ . · . ∴ 🐚 . . . · · ⁘ . . · ⁘ . ◦ ∴ ◦ ⁘ ∴ . ·\n. · . ⁘ ◦ . 🐚 . · ∴ ◦ ◦ ∴ ◦ · ◦ ◦ 🐚 · ⁘ ◦ · . · ·",
-        "suggestion": "and you lead me home Carried on the tide by the princess royalty Of the night, seen to me to us all You like a solo on an easy swell Everything I carry you can carry as well When I come on in like a river The end, you take me in the way You'd greet an old friend There with the",
+        "suggestion": "And you lead me home Carried on the tide By the princess royalty Of the night Saint Amita Lassa You like to sell You're on an easy swath Everything I carry, you can carry as well When I come on an echo of the end You take me in the way you'd greet an old friend There with the tide",
         "start": 182.531,
         "reason": "recognition-disagreement"
       }
@@ -1328,134 +1328,6 @@
     "title": "𝙍𝙚𝙚𝙨𝙚’𝙨 ⓟⓘⓔⓒⓔⓢ #BassBattle (Need more Cowbell!)",
     "corrections": [],
     "suggestions": []
-  },
-  {
-    "id": "2425cecf-babd-4e94-b3ef-eba6eddeae19",
-    "title": "Child in the Dark",
-    "corrections": [
-      {
-        "original": "All in your dreams",
-        "replacement": "in your dreams",
-        "source": "two-model-agreement",
-        "start": 157.106
-      }
-    ],
-    "suggestions": [
-      {
-        "original": "You love the crash not the prayer at all",
-        "suggestion": "The crash, the hair, the all",
-        "start": 30.465,
-        "reason": "recognition-disagreement"
-      },
-      {
-        "original": "Be careless and I will haunt you in the dark",
-        "suggestion": "careless and I will want you in the dark",
-        "start": 39.66,
-        "reason": "recognition-disagreement"
-      },
-      {
-        "original": "Be careless I will haunt you",
-        "suggestion": "careless on you",
-        "start": 47.276,
-        "reason": "recognition-disagreement"
-      },
-      {
-        "original": "Amazing is the red light thunder of Code Crimson",
-        "suggestion": "the same as the night I've come to this",
-        "start": 53.034,
-        "reason": "recognition-disagreement"
-      },
-      {
-        "original": "Amazing is the red light",
-        "suggestion": "I'm the same as the night",
-        "start": 57.771,
-        "reason": "recognition-disagreement"
-      },
-      {
-        "original": "This is my neon blood thunder of Code Crimson",
-        "suggestion": "is my dream. I've come to this place.",
-        "start": 60.217,
-        "reason": "recognition-disagreement"
-      },
-      {
-        "original": "You can't touch me in the dark",
-        "suggestion": "I've to this place.",
-        "start": 64.273,
-        "reason": "recognition-disagreement"
-      },
-      {
-        "original": "I keep your secrets in locks and keys",
-        "suggestion": "Yes,",
-        "start": 75.511,
-        "reason": "recognition-disagreement"
-      },
-      {
-        "original": "All in your dreams",
-        "suggestion": "dreams",
-        "start": 79.18,
-        "reason": "recognition-disagreement"
-      },
-      {
-        "original": "Ein Herz ein Schlag all in your dreams",
-        "suggestion": "the earth of your",
-        "start": 81.177,
-        "reason": "recognition-disagreement"
-      },
-      {
-        "original": "Don't hold your breath don't waste your time",
-        "suggestion": "you have done is you time",
-        "start": 93.019,
-        "reason": "recognition-disagreement"
-      },
-      {
-        "original": "You can't touch me",
-        "suggestion": "can touch me.",
-        "start": 95.954,
-        "reason": "recognition-disagreement"
-      },
-      {
-        "original": "Amazing is the red light",
-        "suggestion": "My",
-        "start": 127.338,
-        "reason": "recognition-disagreement"
-      },
-      {
-        "original": "Amazing is the red light thunder of Code Crimson",
-        "suggestion": "sins are gone once.",
-        "start": 129.382,
-        "reason": "recognition-disagreement"
-      },
-      {
-        "original": "Don't hold your breath don't waste your time",
-        "suggestion": "You're the son.",
-        "start": 134.49,
-        "reason": "recognition-disagreement"
-      },
-      {
-        "original": "You can't touch me for I am the child in the dark",
-        "suggestion": "You're king. You're the son.",
-        "start": 138.112,
-        "reason": "recognition-disagreement"
-      },
-      {
-        "original": "Be careless and I will haunt you in the dark",
-        "suggestion": "and I will haunt you in the dark.",
-        "start": 144.475,
-        "reason": "recognition-disagreement"
-      },
-      {
-        "original": "I keep your secrets in locks and keys",
-        "suggestion": "keep your secrets and locks and keys",
-        "start": 153.53,
-        "reason": "recognition-disagreement"
-      },
-      {
-        "original": "Thunder of Code Crimson",
-        "suggestion": "of cold crimson.",
-        "start": 160.029,
-        "reason": "recognition-disagreement"
-      }
-    ]
   },
   {
     "id": "a203b02d-d32a-46ab-8fc7-6e96e47aab14",

@@ -170,20 +170,6 @@
     "warnings": []
   },
   {
-    "id": "2425cecf-babd-4e94-b3ef-eba6eddeae19",
-    "title": "Child in the Dark",
-    "status": "cached",
-    "lines": 32,
-    "alignedWords": 135,
-    "totalWords": 228,
-    "baselineWords": 95,
-    "coverage": 0.592,
-    "mode": "word",
-    "corrections": 1,
-    "reviewSuggestions": 19,
-    "warnings": []
-  },
-  {
     "id": "a203b02d-d32a-46ab-8fc7-6e96e47aab14",
     "title": "Subsonic Collapse #BASSBATTLE",
     "status": "no-lyrics",
