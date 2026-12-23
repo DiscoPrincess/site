@@ -2642,7 +2642,7 @@
         "alignedLyrics": "$undefined",
         "lyrics": "",
         "likes": 33,
-        "plays": 295,
+        "plays": 296,
         "comments": 4,
         "url": "https://treblo.com/song/a6767a8e-213f-407c-95f0-dde8709ae346"
       },
@@ -3228,7 +3228,7 @@
         ],
         "lyrics": "$24",
         "likes": 17,
-        "plays": 220,
+        "plays": 221,
         "comments": 4,
         "url": "https://treblo.com/song/23376ffd-4672-48a0-ad80-0c7afaaf0b0c"
       },
@@ -4434,7 +4434,7 @@
     "trackCount": 16,
     "duration": 3399,
     "trackLikes": 187,
-    "plays": 1622,
+    "plays": 1624,
     "artists": 11
   }
 ]
